@@ -11,7 +11,7 @@
       --navy: #27445d;
       --ink: #26333d;
       --muted: #526675;
-      --cream: #f6f4ef;
+      --page-background: #5CADAD;
       --blue: #e7eef2;
       --line: #deded6;
       --radius: 16px;
@@ -21,7 +21,7 @@
 
     body {
       margin: 0;
-      background: var(--cream);
+      background: var(--page-background);
       color: var(--ink);
       font-family: system-ui, "Noto Sans TC", "Noto Sans KR", "Microsoft JhengHei", sans-serif;
       line-height: 1.55;
@@ -122,6 +122,14 @@
 
     .card h3 { margin: .55rem 0 .15rem; font-size: 1.15rem; overflow-wrap: anywhere; }
     .card p { margin: 0; color: var(--muted); font-size: .925rem; }
+
+    .card .trip-note {
+      margin-top: .6rem;
+      padding: .55rem .75rem;
+      border-inline-start: 3px solid var(--page-background);
+      border-radius: 0 8px 8px 0;
+      background: #edf7f7;
+    }
 
     .map {
       display: inline-flex;
@@ -323,6 +331,25 @@
                   <span data-text="map">開啟地圖</span><span aria-hidden="true">↗</span>
                 </a>
               </li>
+              <li class="card">
+                <span class="when" data-text="midday">中午</span>
+                <h3 data-text="hotpot">西門無老鍋</h3>
+                <p data-text="hotpotNote">午餐吃火鍋</p>
+                <a class="map" href="https://maps.app.goo.gl/5YRmMRpXr5agcbuZ8"
+                   target="_blank" rel="noopener">
+                  <span data-text="map">開啟地圖</span><span aria-hidden="true">↗</span>
+                </a>
+              </li>
+              <li class="card">
+                <span class="when" data-text="airport">機場</span>
+                <h3 data-text="pineappleShop">微熱山丘</h3>
+                <p data-text="pineappleNote">鳳梨酥伴手禮</p>
+                <p class="trip-note" data-text="airportMessage">怕行程耽誤，我先把機場伴手禮店的位置給你，到機場也可以買鳳梨酥。</p>
+                <a class="map" href="https://maps.app.goo.gl/nYU4sSCvB8CW9bvB7?g_st=ic"
+                   target="_blank" rel="noopener">
+                  <span data-text="map">開啟地圖</span><span aria-hidden="true">↗</span>
+                </a>
+              </li>
             </ol>
           </section>
       </div>
@@ -420,6 +447,13 @@
         afterBreakfast: "早餐後",
         bakery: "如邑堂餅家",
         bakeryNote: "買伴手禮",
+        midday: "中午",
+        hotpot: "西門無老鍋",
+        hotpotNote: "午餐吃火鍋",
+        airport: "機場",
+        pineappleShop: "微熱山丘",
+        pineappleNote: "鳳梨酥伴手禮",
+        airportMessage: "怕行程耽誤，我先把機場伴手禮店的位置給你，到機場也可以買鳳梨酥。",
         map: "開啟地圖",
       },
       en: {
@@ -457,6 +491,13 @@
         afterBreakfast: "After breakfast",
         bakery: "Ru Yi Tang Bakery (如邑堂餅家)",
         bakeryNote: "Shop for souvenirs",
+        midday: "Midday",
+        hotpot: "Wulao Hot Pot · Ximen (西門無老鍋)",
+        hotpotNote: "Hot pot lunch",
+        airport: "At the airport",
+        pineappleShop: "SunnyHills (微熱山丘)",
+        pineappleNote: "Pineapple cakes to take home",
+        airportMessage: "I’m sending you the airport shop location in case we run behind. You can pick up pineapple cakes at the airport too.",
         map: "Open map",
       },
       ko: {
@@ -494,6 +535,13 @@
         afterBreakfast: "아침 식사 후",
         bakery: "루이탕 제과점 (如邑堂餅家)",
         bakeryNote: "선물용 과자 사기",
+        midday: "점심 무렵",
+        hotpot: "시먼 우라오 훠궈 (西門無老鍋)",
+        hotpotNote: "점심은 훠궈",
+        airport: "공항",
+        pineappleShop: "써니힐 (微熱山丘)",
+        pineappleNote: "선물용 펑리수",
+        airportMessage: "혹시 일정이 밀릴까 봐 공항 기념품 가게 위치를 미리 알려줄게. 공항에서도 펑리수를 살 수 있어.",
         map: "지도 열기",
       },
     };
