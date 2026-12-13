@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#27445d">
+  <meta name="theme-color" content="#5CADAD">
   <title>台北旅行行程｜12/18–12/19</title>
   <style>
     :root {
@@ -11,7 +11,7 @@
       --navy: #27445d;
       --ink: #26333d;
       --muted: #526675;
-      --page-background: #5CADAD;
+      --teal: #5CADAD;
       --blue: #e7eef2;
       --line: #deded6;
       --radius: 16px;
@@ -21,7 +21,7 @@
 
     body {
       margin: 0;
-      background: var(--page-background);
+      background: #fff;
       color: var(--ink);
       font-family: system-ui, "Noto Sans TC", "Noto Sans KR", "Microsoft JhengHei", sans-serif;
       line-height: 1.55;
@@ -35,8 +35,8 @@
     header {
       padding: clamp(1.75rem, 6vw, 3.5rem) 0;
       border-radius: 0 0 24px 24px;
-      background: linear-gradient(135deg, var(--navy), #385f77);
-      color: white;
+      background: var(--teal);
+      color: var(--ink);
     }
 
     .hero {
@@ -47,7 +47,7 @@
       gap: 1.25rem;
     }
 
-    .dates { margin: 0 0 .35rem; color: #e2edf3; font-variant-numeric: tabular-nums; }
+    .dates { margin: 0 0 .35rem; color: var(--ink); font-variant-numeric: tabular-nums; }
     h1 { margin: 0; font-size: clamp(1.9rem, 5vw, 3.1rem); line-height: 1.18; }
 
     .language-picker {
@@ -55,7 +55,7 @@
       flex-wrap: wrap;
       gap: .3rem;
       padding: .25rem;
-      border: 1px solid #88a4b7;
+      border: 1px solid var(--navy);
       border-radius: 14px;
     }
 
@@ -65,7 +65,7 @@
       border: 0;
       border-radius: 10px;
       background: transparent;
-      color: white;
+      color: var(--ink);
       font: inherit;
       font-size: .875rem;
       cursor: pointer;
@@ -78,7 +78,7 @@
     }
 
     :focus-visible { outline: 3px solid #a04e16; outline-offset: 3px; }
-    header :focus-visible { outline-color: #ffe2a7; }
+    header :focus-visible { outline-color: var(--ink); }
 
     main { padding-block: 1.5rem 2.5rem; }
 
@@ -126,7 +126,7 @@
     .card .trip-note {
       margin-top: .6rem;
       padding: .55rem .75rem;
-      border-inline-start: 3px solid var(--page-background);
+      border-inline-start: 3px solid var(--teal);
       border-radius: 0 8px 8px 0;
       background: #edf7f7;
     }
