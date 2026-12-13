@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#27445d">
+  <title>台北旅行行程｜12/18–12/19</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #27445d;
+      --ink: #26333d;
+      --muted: #526675;
+      --cream: #f6f4ef;
+      --blue: #e7eef2;
+      --line: #deded6;
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: system-ui, "Noto Sans TC", "Noto Sans KR", "Microsoft JhengHei", sans-serif;
+      line-height: 1.55;
+    }
+
+    .wrap {
+      width: min(100% - 2rem, 50rem);
+      margin-inline: auto;
+    }
+
+    header {
+      padding: clamp(1.75rem, 6vw, 3.5rem) 0;
+      border-radius: 0 0 24px 24px;
+      background: linear-gradient(135deg, var(--navy), #385f77);
+      color: white;
+    }
+
+    .hero {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    .dates { margin: 0 0 .35rem; color: #e2edf3; font-variant-numeric: tabular-nums; }
+    h1 { margin: 0; font-size: clamp(1.9rem, 5vw, 3.1rem); line-height: 1.18; }
+
+    .language-picker {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .3rem;
+      padding: .25rem;
+      border: 1px solid #88a4b7;
+      border-radius: 14px;
+    }
+
+    .language-picker button {
+      min-height: 44px;
+      padding: .35rem .65rem;
+      border: 0;
+      border-radius: 10px;
+      background: transparent;
+      color: white;
+      font: inherit;
+      font-size: .875rem;
+      cursor: pointer;
+    }
+
+    .language-picker button[aria-pressed="true"] {
+      background: white;
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    :focus-visible { outline: 3px solid #a04e16; outline-offset: 3px; }
+    header :focus-visible { outline-color: #ffe2a7; }
+
+    main { padding-block: 1.5rem 2.5rem; }
+
+    .days {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .day-heading {
+      display: flex;
+      align-items: baseline;
+      gap: .65rem;
+      margin: 0 0 .8rem;
+      padding-bottom: .5rem;
+      border-bottom: 1px solid var(--line);
+      color: var(--navy);
+      font-size: 1.4rem;
+    }
+
+    .weekday { color: var(--muted); font-size: .95rem; font-weight: 500; }
+    .stops { display: grid; gap: .8rem; list-style: none; padding: 0; margin: 0; }
+
+    .card {
+      padding: 1rem;
+      border-radius: var(--radius);
+      background: white;
+      box-shadow: 0 3px 14px #27445d12;
+    }
+
+    .when {
+      display: inline-block;
+      border-radius: 10px;
+      padding: .3rem .65rem;
+      background: var(--blue);
+      color: var(--navy);
+      font-size: .875rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .card h3 { margin: .55rem 0 .15rem; font-size: 1.15rem; overflow-wrap: anywhere; }
+    .card p { margin: 0; color: var(--muted); font-size: .925rem; }
+
+    .map {
+      display: inline-flex;
+      min-height: 44px;
+      align-items: center;
+      gap: .4rem;
+      margin-top: .75rem;
+      padding: .4rem .75rem;
+      border-radius: 9px;
+      background: var(--navy);
+      color: white;
+      font-size: .875rem;
+      text-decoration: none;
+    }
+
+    .map:hover { background: #385f77; }
+
+    @media (max-width: 38rem) {
+      .days { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap hero">
+      <div>
+        <p class="dates">2026.12.18–12.19</p>
+        <h1 data-text="heading">台北旅行行程</h1>
+      </div>
+      <div class="language-picker" role="group" aria-label="語言">
+        <button type="button" lang="zh-Hant" data-language="zh-Hant" aria-pressed="true">繁體中文</button>
+        <button type="button" lang="en" data-language="en" aria-pressed="false">English</button>
+        <button type="button" lang="ko" data-language="ko" aria-pressed="false">한국어</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="days">
+      <section aria-labelledby="dec-18">
+        <h2 id="dec-18" class="day-heading">
+          <time datetime="2026-12-18">12/18</time>
+          <span class="weekday" data-text="friday">星期五</span>
+        </h2>
+        <ol class="stops" role="list">
+          <li class="card">
+            <time class="when" datetime="2026-12-18T18:40:00+08:00">18:40</time>
+            <h3 data-text="station">台北車站見面</h3>
+            <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Taipei+Main+Station"
+               target="_blank" rel="noopener">
+              <span data-text="map">開啟地圖</span><span aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="card">
+            <span class="when" data-text="afterMeeting">見面後</span>
+            <h3 data-text="market">寧夏夜市</h3>
+            <a class="map" href="https://maps.app.goo.gl/CV8xwDQhqp7qR6MV9"
+               target="_blank" rel="noopener">
+              <span data-text="map">開啟地圖</span><span aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="dec-19">
+        <h2 id="dec-19" class="day-heading">
+          <time datetime="2026-12-19">12/19</time>
+          <span class="weekday" data-text="saturday">星期六</span>
+        </h2>
+        <ol class="stops" role="list">
+          <li class="card">
+            <time class="when" datetime="2026-12-19T08:00:00+08:00">08:00</time>
+            <h3 data-text="breakfast">味鼎西門 with peace</h3>
+            <p data-text="breakfastNote">吃早餐</p>
+            <a class="map" href="https://maps.app.goo.gl/6rjtFP4ZbU7sxeTg8?g_st=ic"
+               target="_blank" rel="noopener">
+              <span data-text="map">開啟地圖</span><span aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="card">
+            <span class="when" data-text="afterBreakfast">早餐後</span>
+            <h3 data-text="bakery">如邑堂餅家</h3>
+            <p data-text="bakeryNote">買伴手禮</p>
+            <a class="map" href="https://maps.app.goo.gl/C7eWnnbwkoUkUJEB9?g_st=ic"
+               target="_blank" rel="noopener">
+              <span data-text="map">開啟地圖</span><span aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ol>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    const translations = {
+      "zh-Hant": {
+        heading: "台北旅行行程",
+        language: "語言",
+        friday: "星期五",
+        saturday: "星期六",
+        station: "台北車站見面",
+        afterMeeting: "見面後",
+        market: "寧夏夜市",
+        breakfast: "味鼎西門 with peace",
+        breakfastNote: "吃早餐",
+        afterBreakfast: "早餐後",
+        bakery: "如邑堂餅家",
+        bakeryNote: "買伴手禮",
+        map: "開啟地圖",
+      },
+      en: {
+        heading: "Taipei Itinerary",
+        language: "Language",
+        friday: "Friday",
+        saturday: "Saturday",
+        station: "Meet at Taipei Main Station",
+        afterMeeting: "After we meet",
+        market: "Ningxia Night Market",
+        breakfast: "Wei Ding Ximen with peace (味鼎西門)",
+        breakfastNote: "Breakfast",
+        afterBreakfast: "After breakfast",
+        bakery: "Ru Yi Tang Bakery (如邑堂餅家)",
+        bakeryNote: "Shop for souvenirs",
+        map: "Open map",
+      },
+      ko: {
+        heading: "타이베이 여행 일정",
+        language: "언어",
+        friday: "금요일",
+        saturday: "토요일",
+        station: "타이베이 메인역에서 만나기",
+        afterMeeting: "만난 뒤",
+        market: "닝샤 야시장",
+        breakfast: "웨이딩 시먼 with peace (味鼎西門)",
+        breakfastNote: "아침 식사",
+        afterBreakfast: "아침 식사 후",
+        bakery: "루이탕 제과점 (如邑堂餅家)",
+        bakeryNote: "선물용 과자 사기",
+        map: "지도 열기",
+      },
+    };
+
+    const languageButtons = document.querySelectorAll("[data-language]");
+    const textElements = document.querySelectorAll("[data-text]");
+    const languagePicker = document.querySelector(".language-picker");
+    const mapLinks = document.querySelectorAll(".map");
+    const preferenceKey = "taipei-december-2026-language";
+
+    function setLanguage(language) {
+      const labels = translations[language];
+      document.documentElement.lang = language;
+      document.title = labels.heading + " | 12/18–12/19";
+      languagePicker.setAttribute("aria-label", labels.language);
+
+      for (const element of textElements) {
+        element.textContent = labels[element.dataset.text];
+      }
+
+      for (const link of mapLinks) {
+        const place = link.closest(".card").querySelector("h3").textContent;
+        link.setAttribute("aria-label", labels.map + " · " + place);
+      }
+
+      for (const button of languageButtons) {
+        button.setAttribute("aria-pressed", button.dataset.language === language);
+      }
+    }
+
+    for (const button of languageButtons) {
+      button.addEventListener("click", () => {
+        setLanguage(button.dataset.language);
+        try {
+          localStorage.setItem(preferenceKey, button.dataset.language);
+        } catch {
+          // Language switching also works when storage is unavailable.
+        }
+      });
+    }
+
+    let savedLanguage;
+    try {
+      savedLanguage = localStorage.getItem(preferenceKey);
+    } catch {
+      // Use the default language when storage is unavailable.
+    }
+
+    setLanguage(Object.hasOwn(translations, savedLanguage) ? savedLanguage : "zh-Hant");
+  </script>
+</body>
+</html>
