@@ -3,17 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#5CADAD">
+  <meta name="theme-color" content="#E2F2EE">
   <title>台北旅行行程｜12/18–12/19</title>
   <style>
     :root {
       color-scheme: light;
-      --navy: #27445d;
-      --ink: #26333d;
-      --muted: #526675;
-      --teal: #5CADAD;
-      --blue: #e7eef2;
-      --line: #deded6;
+      --pine: #28564F;
+      --ink: #213D38;
+      --muted: #526964;
+      --accent: #5CADAD;
+      --mint: #E8F4F0;
+      --mist: #F4F9F7;
+      --shadow: #213D3810;
+      --line: #DCE9E4;
       --radius: 16px;
     }
 
@@ -35,7 +37,7 @@
     header {
       padding: clamp(1.75rem, 6vw, 3.5rem) 0;
       border-radius: 0 0 24px 24px;
-      background: var(--teal);
+      background: linear-gradient(125deg, #DBEFEB, #EFF7EC);
       color: var(--ink);
     }
 
@@ -47,7 +49,7 @@
       gap: 1.25rem;
     }
 
-    .dates { margin: 0 0 .35rem; color: var(--ink); font-variant-numeric: tabular-nums; }
+    .dates { margin: 0 0 .35rem; color: var(--pine); font-variant-numeric: tabular-nums; }
     h1 { margin: 0; font-size: clamp(1.9rem, 5vw, 3.1rem); line-height: 1.18; }
 
     .language-picker {
@@ -55,8 +57,9 @@
       flex-wrap: wrap;
       gap: .3rem;
       padding: .25rem;
-      border: 1px solid var(--navy);
+      border: 1px solid #668D83;
       border-radius: 14px;
+      background: #ffffff65;
     }
 
     .language-picker button {
@@ -73,11 +76,11 @@
 
     .language-picker button[aria-pressed="true"] {
       background: white;
-      color: var(--navy);
+      color: var(--pine);
       font-weight: 700;
     }
 
-    :focus-visible { outline: 3px solid #a04e16; outline-offset: 3px; }
+    :focus-visible { outline: 3px solid var(--pine); outline-offset: 3px; }
     header :focus-visible { outline-color: var(--ink); }
 
     main { padding-block: 1.5rem 2.5rem; }
@@ -95,7 +98,7 @@
       margin: 0 0 .8rem;
       padding-bottom: .5rem;
       border-bottom: 1px solid var(--line);
-      color: var(--navy);
+      color: var(--pine);
       font-size: 1.4rem;
     }
 
@@ -106,15 +109,16 @@
       padding: 1rem;
       border-radius: var(--radius);
       background: white;
-      box-shadow: 0 3px 14px #27445d12;
+      border: 1px solid var(--line);
+      box-shadow: 0 4px 16px var(--shadow);
     }
 
     .when {
       display: inline-block;
       border-radius: 10px;
       padding: .3rem .65rem;
-      background: var(--blue);
-      color: var(--navy);
+      background: var(--mint);
+      color: var(--pine);
       font-size: .875rem;
       font-weight: 700;
       font-variant-numeric: tabular-nums;
@@ -126,9 +130,9 @@
     .card .trip-note {
       margin-top: .6rem;
       padding: .55rem .75rem;
-      border-inline-start: 3px solid var(--teal);
+      border-inline-start: 3px solid var(--accent);
       border-radius: 0 8px 8px 0;
-      background: #edf7f7;
+      background: var(--mist);
     }
 
     .map {
@@ -139,13 +143,13 @@
       margin-top: .75rem;
       padding: .4rem .75rem;
       border-radius: 9px;
-      background: var(--navy);
+      background: var(--pine);
       color: white;
       font-size: .875rem;
       text-decoration: none;
     }
 
-    .map:hover { background: #385f77; }
+    .map:hover { background: #1C443D; }
 
     [hidden] { display: none !important; }
     main { padding-bottom: calc(6rem + env(safe-area-inset-bottom)); }
@@ -155,10 +159,10 @@
       padding: .8rem 1rem;
       border: 0;
       border-radius: var(--radius);
-      background: linear-gradient(135deg, var(--navy), #44667f);
-      color: white;
+      background: var(--mint);
+      color: var(--pine);
     }
-    .weekday { color: #e7eef2; }
+    .weekday { color: var(--muted); }
     .tab-bar {
       position: fixed;
       inset: auto 0 0;
@@ -168,7 +172,7 @@
       padding-bottom: env(safe-area-inset-bottom);
       background: #fff;
       border-top: 1px solid var(--line);
-      box-shadow: 0 -4px 16px #27445d12;
+      box-shadow: 0 -4px 16px var(--shadow);
     }
     .tab-bar button {
       flex: 1 1 0;
@@ -182,7 +186,7 @@
       font-size: .875rem;
       cursor: pointer;
     }
-    .tab-bar button[aria-selected="true"] { background: var(--blue); color: var(--navy); font-weight: 700; }
+    .tab-bar button[aria-selected="true"] { background: var(--mint); color: var(--pine); font-weight: 700; box-shadow: inset 0 3px var(--accent); }
     .tab-bar button:focus-visible { outline-offset: -4px; }
     .tab-icon { display: block; font-size: 1.25rem; }
     .panel-cards { display: grid; gap: .8rem; }
@@ -209,7 +213,7 @@
       border-radius: 12px;
       color: var(--ink);
     }
-    dialog::backdrop { background: #0c1a26bb; }
+    dialog::backdrop { background: #102D26BB; }
     .map-dialog-bar {
       position: sticky;
       top: 0;
@@ -222,7 +226,7 @@
     .map-dialog-body { overflow: auto; max-height: 78dvh; }
     .map-dialog-body img { display: block; width: max(100%, 960px); height: auto; }
     .progress-label { display: flex; justify-content: space-between; margin: 1rem 0 .25rem; }
-    progress { display: block; width: 100%; accent-color: var(--navy); }
+    progress { display: block; width: 100%; accent-color: var(--pine); }
     .checklist { display: grid; gap: .6rem; margin-top: 1rem; }
     .check-item {
       display: flex;
@@ -232,19 +236,19 @@
       padding: .55rem .75rem;
       border: 1px solid var(--line);
       border-radius: 10px;
-      background: #faf9f6;
+      background: var(--mist);
       cursor: pointer;
     }
-    .check-item input { width: 1.2rem; height: 1.2rem; margin: 0; accent-color: var(--navy); flex: none; }
-    .check-item:has(input:checked) { background: var(--blue); }
+    .check-item input { width: 1.2rem; height: 1.2rem; margin: 0; accent-color: var(--pine); flex: none; }
+    .check-item:has(input:checked) { background: var(--mint); }
     .check-item input:checked + span { text-decoration: line-through; }
     .plain-button {
       min-height: 44px;
       padding: .35rem .8rem;
       border: 0;
       border-radius: 9px;
-      background: var(--blue);
-      color: var(--navy);
+      background: var(--mint);
+      color: var(--pine);
       font: inherit;
       font-weight: 700;
       cursor: pointer;
